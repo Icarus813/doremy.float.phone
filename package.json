@@ -89,8 +89,6 @@
     "@opennextjs/cloudflare": "^1.21.2",
     "wrangler": "^4.177.0"
   },
-
-  },
   "overrides": {
     "postcss": "^8.5.23",
     "hast-util-raw": "^9.2.2",
