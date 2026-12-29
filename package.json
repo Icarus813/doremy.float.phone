@@ -84,8 +84,6 @@
     "eslint-config-next": "^15.1.0",
     "tailwindcss": "^4.2.1",
     "typescript": "^5.7.2",
-    "tailwindcss": "^4.2.1",
-    "typescript": "^5.7.2",
     "@opennextjs/cloudflare": "^1.21.2",
     "wrangler": "^4.177.0"
   },
